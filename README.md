@@ -1,0 +1,1 @@
+To run this application, the DBConnection must be filled out appropriately and the database must be created. The App.java can be run for the first user and to test with other users, you can run the Login.java.
